@@ -1,0 +1,1523 @@
+{
+ "gridSize": [
+  15,
+  2,
+  10
+ ],
+ "maxCycles": 3512,
+ "idleCyclesLimit": 348,
+ "particles": [
+  {
+   "id": 1,
+   "type": "Piso",
+   "position": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 2,
+   "type": "Piso",
+   "position": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": 3,
+   "type": "Piso",
+   "position": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": 4,
+   "type": "Piso",
+   "position": [
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "id": 5,
+   "type": "Piso",
+   "position": [
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "id": 6,
+   "type": "Piso",
+   "position": [
+    0,
+    0,
+    5
+   ]
+  },
+  {
+   "id": 7,
+   "type": "Piso",
+   "position": [
+    0,
+    0,
+    6
+   ]
+  },
+  {
+   "id": 8,
+   "type": "Piso",
+   "position": [
+    0,
+    0,
+    7
+   ]
+  },
+  {
+   "id": 9,
+   "type": "Piso",
+   "position": [
+    0,
+    0,
+    8
+   ]
+  },
+  {
+   "id": 10,
+   "type": "Piso",
+   "position": [
+    0,
+    0,
+    9
+   ]
+  },
+  {
+   "id": 11,
+   "type": "Piso",
+   "position": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 12,
+   "type": "Piso",
+   "position": [
+    1,
+    0,
+    1
+   ]
+  },
+  {
+   "id": 13,
+   "type": "Piso",
+   "position": [
+    1,
+    0,
+    2
+   ]
+  },
+  {
+   "id": 14,
+   "type": "Piso",
+   "position": [
+    1,
+    0,
+    3
+   ]
+  },
+  {
+   "id": 15,
+   "type": "Piso",
+   "position": [
+    1,
+    0,
+    4
+   ]
+  },
+  {
+   "id": 16,
+   "type": "Piso",
+   "position": [
+    1,
+    0,
+    5
+   ]
+  },
+  {
+   "id": 17,
+   "type": "Piso",
+   "position": [
+    1,
+    0,
+    6
+   ]
+  },
+  {
+   "id": 18,
+   "type": "Piso",
+   "position": [
+    1,
+    0,
+    7
+   ]
+  },
+  {
+   "id": 19,
+   "type": "Piso",
+   "position": [
+    1,
+    0,
+    8
+   ]
+  },
+  {
+   "id": 20,
+   "type": "Piso",
+   "position": [
+    1,
+    0,
+    9
+   ]
+  },
+  {
+   "id": 21,
+   "type": "Piso",
+   "position": [
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 22,
+   "type": "Piso",
+   "position": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "id": 23,
+   "type": "Piso",
+   "position": [
+    2,
+    0,
+    2
+   ]
+  },
+  {
+   "id": 24,
+   "type": "Piso",
+   "position": [
+    2,
+    0,
+    3
+   ]
+  },
+  {
+   "id": 25,
+   "type": "Piso",
+   "position": [
+    2,
+    0,
+    4
+   ]
+  },
+  {
+   "id": 26,
+   "type": "Piso",
+   "position": [
+    2,
+    0,
+    5
+   ]
+  },
+  {
+   "id": 27,
+   "type": "Piso",
+   "position": [
+    2,
+    0,
+    6
+   ]
+  },
+  {
+   "id": 28,
+   "type": "Piso",
+   "position": [
+    2,
+    0,
+    7
+   ]
+  },
+  {
+   "id": 29,
+   "type": "Piso",
+   "position": [
+    2,
+    0,
+    8
+   ]
+  },
+  {
+   "id": 30,
+   "type": "Piso",
+   "position": [
+    2,
+    0,
+    9
+   ]
+  },
+  {
+   "id": 31,
+   "type": "Piso",
+   "position": [
+    3,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 32,
+   "type": "Piso",
+   "position": [
+    3,
+    0,
+    1
+   ]
+  },
+  {
+   "id": 33,
+   "type": "Piso",
+   "position": [
+    3,
+    0,
+    2
+   ]
+  },
+  {
+   "id": 34,
+   "type": "Piso",
+   "position": [
+    3,
+    0,
+    3
+   ]
+  },
+  {
+   "id": 35,
+   "type": "Piso",
+   "position": [
+    3,
+    0,
+    4
+   ]
+  },
+  {
+   "id": 36,
+   "type": "Piso",
+   "position": [
+    3,
+    0,
+    5
+   ]
+  },
+  {
+   "id": 37,
+   "type": "Piso",
+   "position": [
+    3,
+    0,
+    6
+   ]
+  },
+  {
+   "id": 38,
+   "type": "Piso",
+   "position": [
+    3,
+    0,
+    7
+   ]
+  },
+  {
+   "id": 39,
+   "type": "Piso",
+   "position": [
+    3,
+    0,
+    8
+   ]
+  },
+  {
+   "id": 40,
+   "type": "Piso",
+   "position": [
+    3,
+    0,
+    9
+   ]
+  },
+  {
+   "id": 41,
+   "type": "Piso",
+   "position": [
+    4,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 42,
+   "type": "Piso",
+   "position": [
+    4,
+    0,
+    1
+   ]
+  },
+  {
+   "id": 43,
+   "type": "Piso",
+   "position": [
+    4,
+    0,
+    2
+   ]
+  },
+  {
+   "id": 44,
+   "type": "Piso",
+   "position": [
+    4,
+    0,
+    3
+   ]
+  },
+  {
+   "id": 45,
+   "type": "Piso",
+   "position": [
+    4,
+    0,
+    4
+   ]
+  },
+  {
+   "id": 46,
+   "type": "Piso",
+   "position": [
+    4,
+    0,
+    5
+   ]
+  },
+  {
+   "id": 47,
+   "type": "Piso",
+   "position": [
+    4,
+    0,
+    6
+   ]
+  },
+  {
+   "id": 48,
+   "type": "Piso",
+   "position": [
+    4,
+    0,
+    7
+   ]
+  },
+  {
+   "id": 49,
+   "type": "Piso",
+   "position": [
+    4,
+    0,
+    8
+   ]
+  },
+  {
+   "id": 50,
+   "type": "Piso",
+   "position": [
+    4,
+    0,
+    9
+   ]
+  },
+  {
+   "id": 51,
+   "type": "Piso",
+   "position": [
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 52,
+   "type": "Piso",
+   "position": [
+    5,
+    0,
+    1
+   ]
+  },
+  {
+   "id": 53,
+   "type": "Piso",
+   "position": [
+    5,
+    0,
+    2
+   ]
+  },
+  {
+   "id": 54,
+   "type": "Piso",
+   "position": [
+    5,
+    0,
+    3
+   ]
+  },
+  {
+   "id": 55,
+   "type": "Piso",
+   "position": [
+    5,
+    0,
+    4
+   ]
+  },
+  {
+   "id": 56,
+   "type": "Piso",
+   "position": [
+    5,
+    0,
+    5
+   ]
+  },
+  {
+   "id": 57,
+   "type": "Piso",
+   "position": [
+    5,
+    0,
+    6
+   ]
+  },
+  {
+   "id": 58,
+   "type": "Piso",
+   "position": [
+    5,
+    0,
+    7
+   ]
+  },
+  {
+   "id": 59,
+   "type": "Piso",
+   "position": [
+    5,
+    0,
+    8
+   ]
+  },
+  {
+   "id": 60,
+   "type": "Piso",
+   "position": [
+    5,
+    0,
+    9
+   ]
+  },
+  {
+   "id": 61,
+   "type": "Piso",
+   "position": [
+    6,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 62,
+   "type": "Piso",
+   "position": [
+    6,
+    0,
+    1
+   ]
+  },
+  {
+   "id": 63,
+   "type": "Piso",
+   "position": [
+    6,
+    0,
+    2
+   ]
+  },
+  {
+   "id": 64,
+   "type": "Piso",
+   "position": [
+    6,
+    0,
+    3
+   ]
+  },
+  {
+   "id": 65,
+   "type": "Piso",
+   "position": [
+    6,
+    0,
+    4
+   ]
+  },
+  {
+   "id": 66,
+   "type": "Piso",
+   "position": [
+    6,
+    0,
+    5
+   ]
+  },
+  {
+   "id": 67,
+   "type": "Piso",
+   "position": [
+    6,
+    0,
+    6
+   ]
+  },
+  {
+   "id": 68,
+   "type": "Piso",
+   "position": [
+    6,
+    0,
+    7
+   ]
+  },
+  {
+   "id": 69,
+   "type": "Piso",
+   "position": [
+    6,
+    0,
+    8
+   ]
+  },
+  {
+   "id": 70,
+   "type": "Piso",
+   "position": [
+    6,
+    0,
+    9
+   ]
+  },
+  {
+   "id": 71,
+   "type": "Piso",
+   "position": [
+    7,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 72,
+   "type": "Piso",
+   "position": [
+    7,
+    0,
+    1
+   ]
+  },
+  {
+   "id": 73,
+   "type": "Piso",
+   "position": [
+    7,
+    0,
+    2
+   ]
+  },
+  {
+   "id": 74,
+   "type": "Piso",
+   "position": [
+    7,
+    0,
+    3
+   ]
+  },
+  {
+   "id": 75,
+   "type": "Piso",
+   "position": [
+    7,
+    0,
+    4
+   ]
+  },
+  {
+   "id": 76,
+   "type": "Piso",
+   "position": [
+    7,
+    0,
+    5
+   ]
+  },
+  {
+   "id": 77,
+   "type": "Piso",
+   "position": [
+    7,
+    0,
+    6
+   ]
+  },
+  {
+   "id": 78,
+   "type": "Piso",
+   "position": [
+    7,
+    0,
+    7
+   ]
+  },
+  {
+   "id": 79,
+   "type": "Piso",
+   "position": [
+    7,
+    0,
+    8
+   ]
+  },
+  {
+   "id": 80,
+   "type": "Piso",
+   "position": [
+    7,
+    0,
+    9
+   ]
+  },
+  {
+   "id": 81,
+   "type": "Piso",
+   "position": [
+    8,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 82,
+   "type": "Piso",
+   "position": [
+    8,
+    0,
+    1
+   ]
+  },
+  {
+   "id": 83,
+   "type": "Piso",
+   "position": [
+    8,
+    0,
+    2
+   ]
+  },
+  {
+   "id": 84,
+   "type": "Piso",
+   "position": [
+    8,
+    0,
+    3
+   ]
+  },
+  {
+   "id": 85,
+   "type": "Piso",
+   "position": [
+    8,
+    0,
+    4
+   ]
+  },
+  {
+   "id": 86,
+   "type": "Piso",
+   "position": [
+    8,
+    0,
+    5
+   ]
+  },
+  {
+   "id": 87,
+   "type": "Piso",
+   "position": [
+    8,
+    0,
+    6
+   ]
+  },
+  {
+   "id": 88,
+   "type": "Piso",
+   "position": [
+    8,
+    0,
+    7
+   ]
+  },
+  {
+   "id": 89,
+   "type": "Piso",
+   "position": [
+    8,
+    0,
+    8
+   ]
+  },
+  {
+   "id": 90,
+   "type": "Piso",
+   "position": [
+    8,
+    0,
+    9
+   ]
+  },
+  {
+   "id": 91,
+   "type": "Piso",
+   "position": [
+    9,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 92,
+   "type": "Piso",
+   "position": [
+    9,
+    0,
+    1
+   ]
+  },
+  {
+   "id": 93,
+   "type": "Piso",
+   "position": [
+    9,
+    0,
+    2
+   ]
+  },
+  {
+   "id": 94,
+   "type": "Piso",
+   "position": [
+    9,
+    0,
+    3
+   ]
+  },
+  {
+   "id": 95,
+   "type": "Piso",
+   "position": [
+    9,
+    0,
+    4
+   ]
+  },
+  {
+   "id": 96,
+   "type": "Piso",
+   "position": [
+    9,
+    0,
+    5
+   ]
+  },
+  {
+   "id": 97,
+   "type": "Piso",
+   "position": [
+    9,
+    0,
+    6
+   ]
+  },
+  {
+   "id": 98,
+   "type": "Piso",
+   "position": [
+    9,
+    0,
+    7
+   ]
+  },
+  {
+   "id": 99,
+   "type": "Piso",
+   "position": [
+    9,
+    0,
+    8
+   ]
+  },
+  {
+   "id": 100,
+   "type": "Piso",
+   "position": [
+    9,
+    0,
+    9
+   ]
+  },
+  {
+   "id": 101,
+   "type": "Piso",
+   "position": [
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 102,
+   "type": "Piso",
+   "position": [
+    10,
+    0,
+    1
+   ]
+  },
+  {
+   "id": 103,
+   "type": "Piso",
+   "position": [
+    10,
+    0,
+    2
+   ]
+  },
+  {
+   "id": 104,
+   "type": "Piso",
+   "position": [
+    10,
+    0,
+    3
+   ]
+  },
+  {
+   "id": 105,
+   "type": "Piso",
+   "position": [
+    10,
+    0,
+    4
+   ]
+  },
+  {
+   "id": 106,
+   "type": "Piso",
+   "position": [
+    10,
+    0,
+    5
+   ]
+  },
+  {
+   "id": 107,
+   "type": "Piso",
+   "position": [
+    10,
+    0,
+    6
+   ]
+  },
+  {
+   "id": 108,
+   "type": "Piso",
+   "position": [
+    10,
+    0,
+    7
+   ]
+  },
+  {
+   "id": 109,
+   "type": "Piso",
+   "position": [
+    10,
+    0,
+    8
+   ]
+  },
+  {
+   "id": 110,
+   "type": "Piso",
+   "position": [
+    10,
+    0,
+    9
+   ]
+  },
+  {
+   "id": 111,
+   "type": "Piso",
+   "position": [
+    11,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 112,
+   "type": "PisoAlvo",
+   "position": [
+    11,
+    0,
+    1
+   ]
+  },
+  {
+   "id": 113,
+   "type": "PisoAlvo",
+   "position": [
+    11,
+    0,
+    2
+   ]
+  },
+  {
+   "id": 114,
+   "type": "PisoAlvo",
+   "position": [
+    11,
+    0,
+    3
+   ]
+  },
+  {
+   "id": 115,
+   "type": "PisoAlvo",
+   "position": [
+    11,
+    0,
+    4
+   ]
+  },
+  {
+   "id": 116,
+   "type": "PisoAlvo",
+   "position": [
+    11,
+    0,
+    5
+   ]
+  },
+  {
+   "id": 117,
+   "type": "PisoAlvo",
+   "position": [
+    11,
+    0,
+    6
+   ]
+  },
+  {
+   "id": 118,
+   "type": "Piso",
+   "position": [
+    11,
+    0,
+    7
+   ]
+  },
+  {
+   "id": 119,
+   "type": "Piso",
+   "position": [
+    11,
+    0,
+    8
+   ]
+  },
+  {
+   "id": 120,
+   "type": "Piso",
+   "position": [
+    11,
+    0,
+    9
+   ]
+  },
+  {
+   "id": 121,
+   "type": "Piso",
+   "position": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 122,
+   "type": "PisoAlvo",
+   "position": [
+    12,
+    0,
+    1
+   ]
+  },
+  {
+   "id": 123,
+   "type": "PisoAlvo",
+   "position": [
+    12,
+    0,
+    2
+   ]
+  },
+  {
+   "id": 124,
+   "type": "PisoAlvo",
+   "position": [
+    12,
+    0,
+    3
+   ]
+  },
+  {
+   "id": 125,
+   "type": "PisoAlvo",
+   "position": [
+    12,
+    0,
+    4
+   ]
+  },
+  {
+   "id": 126,
+   "type": "PisoAlvo",
+   "position": [
+    12,
+    0,
+    5
+   ]
+  },
+  {
+   "id": 127,
+   "type": "PisoAlvo",
+   "position": [
+    12,
+    0,
+    6
+   ]
+  },
+  {
+   "id": 128,
+   "type": "Piso",
+   "position": [
+    12,
+    0,
+    7
+   ]
+  },
+  {
+   "id": 129,
+   "type": "Piso",
+   "position": [
+    12,
+    0,
+    8
+   ]
+  },
+  {
+   "id": 130,
+   "type": "Piso",
+   "position": [
+    12,
+    0,
+    9
+   ]
+  },
+  {
+   "id": 131,
+   "type": "Piso",
+   "position": [
+    13,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 132,
+   "type": "PisoAlvo",
+   "position": [
+    13,
+    0,
+    1
+   ]
+  },
+  {
+   "id": 133,
+   "type": "PisoAlvo",
+   "position": [
+    13,
+    0,
+    2
+   ]
+  },
+  {
+   "id": 134,
+   "type": "PisoAlvo",
+   "position": [
+    13,
+    0,
+    3
+   ]
+  },
+  {
+   "id": 135,
+   "type": "PisoAlvo",
+   "position": [
+    13,
+    0,
+    4
+   ]
+  },
+  {
+   "id": 136,
+   "type": "PisoAlvo",
+   "position": [
+    13,
+    0,
+    5
+   ]
+  },
+  {
+   "id": 137,
+   "type": "PisoAlvo",
+   "position": [
+    13,
+    0,
+    6
+   ]
+  },
+  {
+   "id": 138,
+   "type": "Piso",
+   "position": [
+    13,
+    0,
+    7
+   ]
+  },
+  {
+   "id": 139,
+   "type": "Piso",
+   "position": [
+    13,
+    0,
+    8
+   ]
+  },
+  {
+   "id": 140,
+   "type": "Piso",
+   "position": [
+    13,
+    0,
+    9
+   ]
+  },
+  {
+   "id": 141,
+   "type": "Piso",
+   "position": [
+    14,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 142,
+   "type": "Piso",
+   "position": [
+    14,
+    0,
+    1
+   ]
+  },
+  {
+   "id": 143,
+   "type": "Piso",
+   "position": [
+    14,
+    0,
+    2
+   ]
+  },
+  {
+   "id": 144,
+   "type": "Piso",
+   "position": [
+    14,
+    0,
+    3
+   ]
+  },
+  {
+   "id": 145,
+   "type": "Piso",
+   "position": [
+    14,
+    0,
+    4
+   ]
+  },
+  {
+   "id": 146,
+   "type": "Piso",
+   "position": [
+    14,
+    0,
+    5
+   ]
+  },
+  {
+   "id": 147,
+   "type": "Piso",
+   "position": [
+    14,
+    0,
+    6
+   ]
+  },
+  {
+   "id": 148,
+   "type": "Piso",
+   "position": [
+    14,
+    0,
+    7
+   ]
+  },
+  {
+   "id": 149,
+   "type": "Piso",
+   "position": [
+    14,
+    0,
+    8
+   ]
+  },
+  {
+   "id": 150,
+   "type": "Piso",
+   "position": [
+    14,
+    0,
+    9
+   ]
+  },
+  {
+   "id": 151,
+   "type": "Modulo",
+   "position": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": 152,
+   "type": "Modulo",
+   "position": [
+    1,
+    1,
+    2
+   ]
+  },
+  {
+   "id": 153,
+   "type": "Modulo",
+   "position": [
+    1,
+    1,
+    3
+   ]
+  },
+  {
+   "id": 154,
+   "type": "Modulo",
+   "position": [
+    2,
+    1,
+    1
+   ]
+  },
+  {
+   "id": 155,
+   "type": "Modulo",
+   "position": [
+    2,
+    1,
+    2
+   ]
+  },
+  {
+   "id": 156,
+   "type": "Modulo",
+   "position": [
+    2,
+    1,
+    3
+   ]
+  },
+  {
+   "id": 157,
+   "type": "Modulo",
+   "position": [
+    3,
+    1,
+    1
+   ]
+  },
+  {
+   "id": 158,
+   "type": "Modulo",
+   "position": [
+    3,
+    1,
+    2
+   ]
+  },
+  {
+   "id": 159,
+   "type": "Modulo",
+   "position": [
+    3,
+    1,
+    3
+   ]
+  },
+  {
+   "id": 160,
+   "type": "Modulo",
+   "position": [
+    4,
+    1,
+    1
+   ]
+  },
+  {
+   "id": 161,
+   "type": "Modulo",
+   "position": [
+    4,
+    1,
+    2
+   ]
+  },
+  {
+   "id": 162,
+   "type": "Modulo",
+   "position": [
+    4,
+    1,
+    3
+   ]
+  },
+  {
+   "id": 163,
+   "type": "Modulo",
+   "position": [
+    5,
+    1,
+    1
+   ]
+  },
+  {
+   "id": 164,
+   "type": "Modulo",
+   "position": [
+    5,
+    1,
+    2
+   ]
+  },
+  {
+   "id": 165,
+   "type": "Modulo",
+   "position": [
+    5,
+    1,
+    3
+   ]
+  },
+  {
+   "id": 166,
+   "type": "Modulo",
+   "position": [
+    6,
+    1,
+    1
+   ]
+  },
+  {
+   "id": 167,
+   "type": "Modulo",
+   "position": [
+    6,
+    1,
+    2
+   ]
+  },
+  {
+   "id": 168,
+   "type": "Modulo",
+   "position": [
+    6,
+    1,
+    3
+   ]
+  }
+ ]
+}

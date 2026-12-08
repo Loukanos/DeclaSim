@@ -1,0 +1,19 @@
+{
+  "Particula_Regras": {
+    "onInit": [
+      {
+        "actions": [
+          "setState('x', 0)"
+        ]
+      }
+    ],
+    "onStep": [
+      {
+        "condition": "checkState('x', '==', 1)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      }
+    ]
+  }
+}

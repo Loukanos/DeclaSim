@@ -1,0 +1,62 @@
+{
+  "Semente": {
+    "onInit": [
+      {
+        "actions": [
+          "setState('g', 0)",
+          "sendMessage('g', 0)"
+        ]
+      }
+    ]
+  },
+  "Particula": {
+    "onInit": [
+      {
+        "actions": [
+          "setState('g', 1000)"
+        ]
+      }
+    ],
+    "onMessage": [
+      {
+        "condition": "checkMessage('g')",
+        "actions": [
+          "setState('c', messageValue())",
+          "setState('c', +1)"
+        ]
+      },
+      {
+        "condition": "checkState('g', '>', state('c')) And checkState('c', '<=', 14)",
+        "actions": [
+          "setState('g', state('c'))",
+          "setColor('#FFA726')",
+          "sendMessage('g', state('g'))"
+        ]
+      },
+      {
+        "condition": "checkState('g', '>', state('c')) And checkState('c', '>=', 15) And checkState('c', '<=', 28)",
+        "actions": [
+          "setState('g', state('c'))",
+          "setColor('#FFEE58')",
+          "sendMessage('g', state('g'))"
+        ]
+      },
+      {
+        "condition": "checkState('g', '>', state('c')) And checkState('c', '>=', 29) And checkState('c', '<=', 42)",
+        "actions": [
+          "setState('g', state('c'))",
+          "setColor('#66BB6A')",
+          "sendMessage('g', state('g'))"
+        ]
+      },
+      {
+        "condition": "checkState('g', '>', state('c')) And checkState('c', '>=', 43)",
+        "actions": [
+          "setState('g', state('c'))",
+          "setColor('#AB47BC')",
+          "sendMessage('g', state('g'))"
+        ]
+      }
+    ]
+  }
+}

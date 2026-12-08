@@ -1,0 +1,2176 @@
+{
+ "Piso": {
+  "onInit": [
+   {
+    "actions": [
+     "setState('g',0)",
+     "setState('kc',0)",
+     "setState('d',999)",
+     "setState('h1',0)",
+     "setState('n1',0)",
+     "setState('o1',0)",
+     "setState('rj1',0)",
+     "setState('rr1',0)",
+     "setState('h2',0)",
+     "setState('n2',0)",
+     "setState('o2',0)",
+     "setState('rj2',0)",
+     "setState('rr2',0)",
+     "setState('h3',0)",
+     "setState('n3',0)",
+     "setState('o3',0)",
+     "setState('rj3',0)",
+     "setState('rr3',0)",
+     "setState('h4',0)",
+     "setState('n4',0)",
+     "setState('o4',0)",
+     "setState('rj4',0)",
+     "setState('rr4',0)",
+     "setState('ex',0)",
+     "setState('exn',0)",
+     "setState('ez',0)",
+     "setState('ezn',0)",
+     "setState('ac',0)",
+     "setState('own',0)",
+     "setState('ra',0)",
+     "setState('sent',0)",
+     "setState('fsd',0)",
+     "setColor('#2B3137')"
+    ]
+   }
+  ],
+  "onMessage": [
+   {
+    "condition": "checkMessage('D1')",
+    "actions": [
+     "setState('n1', messageValue())",
+     "setState('h1',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('D1') And checkState('d','>',messageValue())",
+    "actions": [
+     "setState('d', messageValue())",
+     "setState('d', +1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('D2')",
+    "actions": [
+     "setState('n2', messageValue())",
+     "setState('h2',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('D2') And checkState('d','>',messageValue())",
+    "actions": [
+     "setState('d', messageValue())",
+     "setState('d', +1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('D3')",
+    "actions": [
+     "setState('n3', messageValue())",
+     "setState('h3',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('D3') And checkState('d','>',messageValue())",
+    "actions": [
+     "setState('d', messageValue())",
+     "setState('d', +1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('D4')",
+    "actions": [
+     "setState('n4', messageValue())",
+     "setState('h4',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('D4') And checkState('d','>',messageValue())",
+    "actions": [
+     "setState('d', messageValue())",
+     "setState('d', +1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('Q1')",
+    "actions": [
+     "setState('o1', messageValue())"
+    ]
+   },
+   {
+    "condition": "checkMessage('Q2')",
+    "actions": [
+     "setState('o2', messageValue())"
+    ]
+   },
+   {
+    "condition": "checkMessage('Q3')",
+    "actions": [
+     "setState('o3', messageValue())"
+    ]
+   },
+   {
+    "condition": "checkMessage('Q4')",
+    "actions": [
+     "setState('o4', messageValue())"
+    ]
+   },
+   {
+    "condition": "checkMessage('P1') And checkState('own','==',0)",
+    "actions": [
+     "setState('own',1)",
+     "setState('fsd',1)",
+     "setState('ra',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('P1') And checkState('own','==',1) And checkState('ra','!=',1) And checkState('fsd','!=',1)",
+    "actions": [
+     "setState('rr1',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('P2') And checkState('own','==',0)",
+    "actions": [
+     "setState('own',1)",
+     "setState('fsd',2)",
+     "setState('ra',2)"
+    ]
+   },
+   {
+    "condition": "checkMessage('P2') And checkState('own','==',1) And checkState('ra','!=',2) And checkState('fsd','!=',2)",
+    "actions": [
+     "setState('rr2',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('P3') And checkState('own','==',0)",
+    "actions": [
+     "setState('own',1)",
+     "setState('fsd',3)",
+     "setState('ra',3)"
+    ]
+   },
+   {
+    "condition": "checkMessage('P3') And checkState('own','==',1) And checkState('ra','!=',3) And checkState('fsd','!=',3)",
+    "actions": [
+     "setState('rr3',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('P4') And checkState('own','==',0)",
+    "actions": [
+     "setState('own',1)",
+     "setState('fsd',4)",
+     "setState('ra',4)"
+    ]
+   },
+   {
+    "condition": "checkMessage('P4') And checkState('own','==',1) And checkState('ra','!=',4) And checkState('fsd','!=',4)",
+    "actions": [
+     "setState('rr4',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('A1')",
+    "actions": [
+     "setState('ac',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('J1')",
+    "actions": [
+     "setState('rj1',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('A2')",
+    "actions": [
+     "setState('ac',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('J2')",
+    "actions": [
+     "setState('rj2',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('A3')",
+    "actions": [
+     "setState('ac',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('J3')",
+    "actions": [
+     "setState('rj3',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('A4')",
+    "actions": [
+     "setState('ac',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('J4')",
+    "actions": [
+     "setState('rj4',1)"
+    ]
+   }
+  ],
+  "onStep": [
+   {
+    "condition": "checkState('g','<',30)",
+    "actions": [
+     "sendMessage('X+','D2', state('d'))",
+     "sendMessage('X-','D1', state('d'))",
+     "sendMessage('Z+','D4', state('d'))",
+     "sendMessage('Z-','D3', state('d'))"
+    ]
+   },
+   {
+    "condition": "checkState('g','==',30) And checkState('h1','==',1) And checkState('h2','==',1)",
+    "actions": [
+     "setState('ex', state('n1'))",
+     "setState('ex', -state('n2'))",
+     "setState('exn', state('n2'))",
+     "setState('exn', -state('n1'))"
+    ]
+   },
+   {
+    "condition": "checkState('g','==',30) And checkState('h3','==',1) And checkState('h4','==',1)",
+    "actions": [
+     "setState('ez', state('n3'))",
+     "setState('ez', -state('n4'))",
+     "setState('ezn', state('n4'))",
+     "setState('ezn', -state('n3'))"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',0)",
+    "actions": [
+     "setState('ac',0)",
+     "setState('own',0)",
+     "setState('fsd',0)",
+     "setState('rj1',0)",
+     "setState('rj2',0)",
+     "setState('rj3',0)",
+     "setState('rj4',0)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',0) And hasNeighbor('Y+')",
+    "actions": [
+     "sendMessage('X+','Q2', 1)",
+     "sendMessage('X-','Q1', 1)",
+     "sendMessage('Z+','Q4', 1)",
+     "sendMessage('Z-','Q3', 1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',0) And Not hasNeighbor('Y+')",
+    "actions": [
+     "sendMessage('X+','Q2', 0)",
+     "sendMessage('X-','Q1', 0)",
+     "sendMessage('Z+','Q4', 0)",
+     "sendMessage('Z-','Q3', 0)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',2)",
+    "actions": [
+     "setState('sent',0)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',2) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o4','==',1) And checkState('rj4','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('Z-','P3', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',2) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o4','==',1) And checkState('rj4','==',0) And asc4",
+    "actions": [
+     "sendMessage('Z-','P3', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',2) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o3','==',1) And checkState('rj3','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('Z+','P4', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',2) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o3','==',1) And checkState('rj3','==',0) And asc3",
+    "actions": [
+     "sendMessage('Z+','P4', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',2) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o1','==',1) And checkState('rj1','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('X+','P2', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',2) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o1','==',1) And checkState('rj1','==',0) And asc1",
+    "actions": [
+     "sendMessage('X+','P2', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',2) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o2','==',1) And checkState('rj2','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('X-','P1', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',2) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o2','==',1) And checkState('rj2','==',0) And asc2",
+    "actions": [
+     "sendMessage('X-','P1', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',4)",
+    "actions": [
+     "setState('sent',0)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',4) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o4','==',1) And checkState('rj4','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('Z-','P3', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',4) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o4','==',1) And checkState('rj4','==',0) And asc4",
+    "actions": [
+     "sendMessage('Z-','P3', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',4) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o3','==',1) And checkState('rj3','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('Z+','P4', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',4) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o3','==',1) And checkState('rj3','==',0) And asc3",
+    "actions": [
+     "sendMessage('Z+','P4', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',4) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o1','==',1) And checkState('rj1','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('X+','P2', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',4) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o1','==',1) And checkState('rj1','==',0) And asc1",
+    "actions": [
+     "sendMessage('X+','P2', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',4) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o2','==',1) And checkState('rj2','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('X-','P1', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',4) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o2','==',1) And checkState('rj2','==',0) And asc2",
+    "actions": [
+     "sendMessage('X-','P1', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',6)",
+    "actions": [
+     "setState('sent',0)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',6) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o4','==',1) And checkState('rj4','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('Z-','P3', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',6) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o4','==',1) And checkState('rj4','==',0) And asc4",
+    "actions": [
+     "sendMessage('Z-','P3', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',6) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o3','==',1) And checkState('rj3','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('Z+','P4', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',6) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o3','==',1) And checkState('rj3','==',0) And asc3",
+    "actions": [
+     "sendMessage('Z+','P4', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',6) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o1','==',1) And checkState('rj1','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('X+','P2', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',6) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o1','==',1) And checkState('rj1','==',0) And asc1",
+    "actions": [
+     "sendMessage('X+','P2', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',6) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o2','==',1) And checkState('rj2','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('X-','P1', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',6) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o2','==',1) And checkState('rj2','==',0) And asc2",
+    "actions": [
+     "sendMessage('X-','P1', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',8)",
+    "actions": [
+     "setState('sent',0)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',8) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o4','==',1) And checkState('rj4','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('Z-','P3', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',8) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o4','==',1) And checkState('rj4','==',0) And asc4",
+    "actions": [
+     "sendMessage('Z-','P3', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',8) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o3','==',1) And checkState('rj3','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('Z+','P4', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',8) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o3','==',1) And checkState('rj3','==',0) And asc3",
+    "actions": [
+     "sendMessage('Z+','P4', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',8) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o1','==',1) And checkState('rj1','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('X+','P2', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',8) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o1','==',1) And checkState('rj1','==',0) And asc1",
+    "actions": [
+     "sendMessage('X+','P2', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',8) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o2','==',1) And checkState('rj2','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('X-','P1', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',8) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o2','==',1) And checkState('rj2','==',0) And asc2",
+    "actions": [
+     "sendMessage('X-','P1', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',10)",
+    "actions": [
+     "setState('sent',0)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',10) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o4','==',1) And checkState('rj4','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('Z-','P3', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',10) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o4','==',1) And checkState('rj4','==',0) And asc4",
+    "actions": [
+     "sendMessage('Z-','P3', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',10) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o3','==',1) And checkState('rj3','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('Z+','P4', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',10) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o3','==',1) And checkState('rj3','==',0) And asc3",
+    "actions": [
+     "sendMessage('Z+','P4', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',10) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o1','==',1) And checkState('rj1','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('X+','P2', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',10) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o1','==',1) And checkState('rj1','==',0) And asc1",
+    "actions": [
+     "sendMessage('X+','P2', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',10) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o2','==',1) And checkState('rj2','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('X-','P1', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',10) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o2','==',1) And checkState('rj2','==',0) And asc2",
+    "actions": [
+     "sendMessage('X-','P1', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',12)",
+    "actions": [
+     "setState('sent',0)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',12) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o4','==',1) And checkState('rj4','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('Z-','P3', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',12) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o4','==',1) And checkState('rj4','==',0) And asc4",
+    "actions": [
+     "sendMessage('Z-','P3', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',12) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o3','==',1) And checkState('rj3','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('Z+','P4', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',12) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o3','==',1) And checkState('rj3','==',0) And asc3",
+    "actions": [
+     "sendMessage('Z+','P4', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',12) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o1','==',1) And checkState('rj1','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('X+','P2', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',12) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o1','==',1) And checkState('rj1','==',0) And asc1",
+    "actions": [
+     "sendMessage('X+','P2', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',12) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o2','==',1) And checkState('rj2','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('X-','P1', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',12) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o2','==',1) And checkState('rj2','==',0) And asc2",
+    "actions": [
+     "sendMessage('X-','P1', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "checkState('ra','==',1)",
+    "actions": [
+     "sendMessage('X+','A2', 1)",
+     "setState('ra',0)"
+    ]
+   },
+   {
+    "condition": "checkState('rr1','==',1)",
+    "actions": [
+     "sendMessage('X+','J2', 1)",
+     "setState('rr1',0)"
+    ]
+   },
+   {
+    "condition": "checkState('ra','==',2)",
+    "actions": [
+     "sendMessage('X-','A1', 1)",
+     "setState('ra',0)"
+    ]
+   },
+   {
+    "condition": "checkState('rr2','==',1)",
+    "actions": [
+     "sendMessage('X-','J1', 1)",
+     "setState('rr2',0)"
+    ]
+   },
+   {
+    "condition": "checkState('ra','==',3)",
+    "actions": [
+     "sendMessage('Z+','A4', 1)",
+     "setState('ra',0)"
+    ]
+   },
+   {
+    "condition": "checkState('rr3','==',1)",
+    "actions": [
+     "sendMessage('Z+','J4', 1)",
+     "setState('rr3',0)"
+    ]
+   },
+   {
+    "condition": "checkState('ra','==',4)",
+    "actions": [
+     "sendMessage('Z-','A3', 1)",
+     "setState('ra',0)"
+    ]
+   },
+   {
+    "condition": "checkState('rr4','==',1)",
+    "actions": [
+     "sendMessage('Z-','J3', 1)",
+     "setState('rr4',0)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',14) And hasNeighbor('Y+')",
+    "actions": [
+     "sendMessage('Y+','FS', state('fsd'))",
+     "sendMessage('Y+','SR', 0)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',14) And hasNeighbor('Y+') And checkState('d','>',0) And asc1 And checkState('h1','==',1) And checkState('o1','==',0)",
+    "actions": [
+     "sendMessage('Y+','SR', 1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',14) And hasNeighbor('Y+') And checkState('d','>',0) And asc2 And checkState('h2','==',1) And checkState('o2','==',0)",
+    "actions": [
+     "sendMessage('Y+','SR', 1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',14) And hasNeighbor('Y+') And checkState('d','>',0) And asc3 And checkState('h3','==',1) And checkState('o3','==',0)",
+    "actions": [
+     "sendMessage('Y+','SR', 1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',14) And hasNeighbor('Y+') And checkState('d','>',0) And asc4 And checkState('h4','==',1) And checkState('o4','==',0)",
+    "actions": [
+     "sendMessage('Y+','SR', 1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',14) And hasNeighbor('Y+') And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('Y+','IN', 1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','<',116)",
+    "actions": [
+     "setState('kc', +1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',116)",
+    "actions": [
+     "setState('kc',0)"
+    ]
+   },
+   {
+    "condition": "checkState('g','<',32)",
+    "actions": [
+     "setState('g', +1)"
+    ]
+   }
+  ]
+ },
+ "PisoAlvo": {
+  "onInit": [
+   {
+    "actions": [
+     "setState('g',0)",
+     "setState('kc',0)",
+     "setState('d',0)",
+     "setState('h1',0)",
+     "setState('n1',0)",
+     "setState('o1',0)",
+     "setState('rj1',0)",
+     "setState('rr1',0)",
+     "setState('h2',0)",
+     "setState('n2',0)",
+     "setState('o2',0)",
+     "setState('rj2',0)",
+     "setState('rr2',0)",
+     "setState('h3',0)",
+     "setState('n3',0)",
+     "setState('o3',0)",
+     "setState('rj3',0)",
+     "setState('rr3',0)",
+     "setState('h4',0)",
+     "setState('n4',0)",
+     "setState('o4',0)",
+     "setState('rj4',0)",
+     "setState('rr4',0)",
+     "setState('ex',0)",
+     "setState('exn',0)",
+     "setState('ez',0)",
+     "setState('ezn',0)",
+     "setState('ac',0)",
+     "setState('own',0)",
+     "setState('ra',0)",
+     "setState('sent',0)",
+     "setState('fsd',0)",
+     "setColor('#5D6D5A')"
+    ]
+   }
+  ],
+  "onMessage": [
+   {
+    "condition": "checkMessage('D1')",
+    "actions": [
+     "setState('n1', messageValue())",
+     "setState('h1',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('D1') And checkState('d','>',messageValue())",
+    "actions": [
+     "setState('d', messageValue())",
+     "setState('d', +1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('D2')",
+    "actions": [
+     "setState('n2', messageValue())",
+     "setState('h2',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('D2') And checkState('d','>',messageValue())",
+    "actions": [
+     "setState('d', messageValue())",
+     "setState('d', +1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('D3')",
+    "actions": [
+     "setState('n3', messageValue())",
+     "setState('h3',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('D3') And checkState('d','>',messageValue())",
+    "actions": [
+     "setState('d', messageValue())",
+     "setState('d', +1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('D4')",
+    "actions": [
+     "setState('n4', messageValue())",
+     "setState('h4',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('D4') And checkState('d','>',messageValue())",
+    "actions": [
+     "setState('d', messageValue())",
+     "setState('d', +1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('Q1')",
+    "actions": [
+     "setState('o1', messageValue())"
+    ]
+   },
+   {
+    "condition": "checkMessage('Q2')",
+    "actions": [
+     "setState('o2', messageValue())"
+    ]
+   },
+   {
+    "condition": "checkMessage('Q3')",
+    "actions": [
+     "setState('o3', messageValue())"
+    ]
+   },
+   {
+    "condition": "checkMessage('Q4')",
+    "actions": [
+     "setState('o4', messageValue())"
+    ]
+   },
+   {
+    "condition": "checkMessage('P1') And checkState('own','==',0)",
+    "actions": [
+     "setState('own',1)",
+     "setState('fsd',1)",
+     "setState('ra',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('P1') And checkState('own','==',1) And checkState('ra','!=',1) And checkState('fsd','!=',1)",
+    "actions": [
+     "setState('rr1',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('P2') And checkState('own','==',0)",
+    "actions": [
+     "setState('own',1)",
+     "setState('fsd',2)",
+     "setState('ra',2)"
+    ]
+   },
+   {
+    "condition": "checkMessage('P2') And checkState('own','==',1) And checkState('ra','!=',2) And checkState('fsd','!=',2)",
+    "actions": [
+     "setState('rr2',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('P3') And checkState('own','==',0)",
+    "actions": [
+     "setState('own',1)",
+     "setState('fsd',3)",
+     "setState('ra',3)"
+    ]
+   },
+   {
+    "condition": "checkMessage('P3') And checkState('own','==',1) And checkState('ra','!=',3) And checkState('fsd','!=',3)",
+    "actions": [
+     "setState('rr3',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('P4') And checkState('own','==',0)",
+    "actions": [
+     "setState('own',1)",
+     "setState('fsd',4)",
+     "setState('ra',4)"
+    ]
+   },
+   {
+    "condition": "checkMessage('P4') And checkState('own','==',1) And checkState('ra','!=',4) And checkState('fsd','!=',4)",
+    "actions": [
+     "setState('rr4',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('A1')",
+    "actions": [
+     "setState('ac',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('J1')",
+    "actions": [
+     "setState('rj1',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('A2')",
+    "actions": [
+     "setState('ac',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('J2')",
+    "actions": [
+     "setState('rj2',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('A3')",
+    "actions": [
+     "setState('ac',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('J3')",
+    "actions": [
+     "setState('rj3',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('A4')",
+    "actions": [
+     "setState('ac',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('J4')",
+    "actions": [
+     "setState('rj4',1)"
+    ]
+   }
+  ],
+  "onStep": [
+   {
+    "condition": "checkState('g','<',30)",
+    "actions": [
+     "sendMessage('X+','D2', state('d'))",
+     "sendMessage('X-','D1', state('d'))",
+     "sendMessage('Z+','D4', state('d'))",
+     "sendMessage('Z-','D3', state('d'))"
+    ]
+   },
+   {
+    "condition": "checkState('g','==',30) And checkState('h1','==',1) And checkState('h2','==',1)",
+    "actions": [
+     "setState('ex', state('n1'))",
+     "setState('ex', -state('n2'))",
+     "setState('exn', state('n2'))",
+     "setState('exn', -state('n1'))"
+    ]
+   },
+   {
+    "condition": "checkState('g','==',30) And checkState('h3','==',1) And checkState('h4','==',1)",
+    "actions": [
+     "setState('ez', state('n3'))",
+     "setState('ez', -state('n4'))",
+     "setState('ezn', state('n4'))",
+     "setState('ezn', -state('n3'))"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',0)",
+    "actions": [
+     "setState('ac',0)",
+     "setState('own',0)",
+     "setState('fsd',0)",
+     "setState('rj1',0)",
+     "setState('rj2',0)",
+     "setState('rj3',0)",
+     "setState('rj4',0)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',0) And hasNeighbor('Y+')",
+    "actions": [
+     "sendMessage('X+','Q2', 1)",
+     "sendMessage('X-','Q1', 1)",
+     "sendMessage('Z+','Q4', 1)",
+     "sendMessage('Z-','Q3', 1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',0) And Not hasNeighbor('Y+')",
+    "actions": [
+     "sendMessage('X+','Q2', 0)",
+     "sendMessage('X-','Q1', 0)",
+     "sendMessage('Z+','Q4', 0)",
+     "sendMessage('Z-','Q3', 0)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',2)",
+    "actions": [
+     "setState('sent',0)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',2) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o4','==',1) And checkState('rj4','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('Z-','P3', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',2) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o4','==',1) And checkState('rj4','==',0) And asc4",
+    "actions": [
+     "sendMessage('Z-','P3', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',2) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o3','==',1) And checkState('rj3','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('Z+','P4', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',2) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o3','==',1) And checkState('rj3','==',0) And asc3",
+    "actions": [
+     "sendMessage('Z+','P4', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',2) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o1','==',1) And checkState('rj1','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('X+','P2', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',2) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o1','==',1) And checkState('rj1','==',0) And asc1",
+    "actions": [
+     "sendMessage('X+','P2', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',2) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o2','==',1) And checkState('rj2','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('X-','P1', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',2) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o2','==',1) And checkState('rj2','==',0) And asc2",
+    "actions": [
+     "sendMessage('X-','P1', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',4)",
+    "actions": [
+     "setState('sent',0)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',4) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o4','==',1) And checkState('rj4','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('Z-','P3', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',4) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o4','==',1) And checkState('rj4','==',0) And asc4",
+    "actions": [
+     "sendMessage('Z-','P3', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',4) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o3','==',1) And checkState('rj3','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('Z+','P4', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',4) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o3','==',1) And checkState('rj3','==',0) And asc3",
+    "actions": [
+     "sendMessage('Z+','P4', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',4) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o1','==',1) And checkState('rj1','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('X+','P2', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',4) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o1','==',1) And checkState('rj1','==',0) And asc1",
+    "actions": [
+     "sendMessage('X+','P2', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',4) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o2','==',1) And checkState('rj2','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('X-','P1', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',4) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o2','==',1) And checkState('rj2','==',0) And asc2",
+    "actions": [
+     "sendMessage('X-','P1', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',6)",
+    "actions": [
+     "setState('sent',0)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',6) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o4','==',1) And checkState('rj4','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('Z-','P3', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',6) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o4','==',1) And checkState('rj4','==',0) And asc4",
+    "actions": [
+     "sendMessage('Z-','P3', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',6) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o3','==',1) And checkState('rj3','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('Z+','P4', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',6) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o3','==',1) And checkState('rj3','==',0) And asc3",
+    "actions": [
+     "sendMessage('Z+','P4', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',6) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o1','==',1) And checkState('rj1','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('X+','P2', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',6) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o1','==',1) And checkState('rj1','==',0) And asc1",
+    "actions": [
+     "sendMessage('X+','P2', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',6) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o2','==',1) And checkState('rj2','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('X-','P1', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',6) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o2','==',1) And checkState('rj2','==',0) And asc2",
+    "actions": [
+     "sendMessage('X-','P1', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',8)",
+    "actions": [
+     "setState('sent',0)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',8) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o4','==',1) And checkState('rj4','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('Z-','P3', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',8) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o4','==',1) And checkState('rj4','==',0) And asc4",
+    "actions": [
+     "sendMessage('Z-','P3', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',8) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o3','==',1) And checkState('rj3','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('Z+','P4', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',8) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o3','==',1) And checkState('rj3','==',0) And asc3",
+    "actions": [
+     "sendMessage('Z+','P4', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',8) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o1','==',1) And checkState('rj1','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('X+','P2', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',8) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o1','==',1) And checkState('rj1','==',0) And asc1",
+    "actions": [
+     "sendMessage('X+','P2', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',8) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o2','==',1) And checkState('rj2','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('X-','P1', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',8) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o2','==',1) And checkState('rj2','==',0) And asc2",
+    "actions": [
+     "sendMessage('X-','P1', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',10)",
+    "actions": [
+     "setState('sent',0)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',10) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o4','==',1) And checkState('rj4','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('Z-','P3', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',10) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o4','==',1) And checkState('rj4','==',0) And asc4",
+    "actions": [
+     "sendMessage('Z-','P3', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',10) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o3','==',1) And checkState('rj3','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('Z+','P4', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',10) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o3','==',1) And checkState('rj3','==',0) And asc3",
+    "actions": [
+     "sendMessage('Z+','P4', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',10) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o1','==',1) And checkState('rj1','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('X+','P2', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',10) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o1','==',1) And checkState('rj1','==',0) And asc1",
+    "actions": [
+     "sendMessage('X+','P2', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',10) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o2','==',1) And checkState('rj2','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('X-','P1', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',10) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o2','==',1) And checkState('rj2','==',0) And asc2",
+    "actions": [
+     "sendMessage('X-','P1', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',12)",
+    "actions": [
+     "setState('sent',0)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',12) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o4','==',1) And checkState('rj4','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('Z-','P3', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',12) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o4','==',1) And checkState('rj4','==',0) And asc4",
+    "actions": [
+     "sendMessage('Z-','P3', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',12) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o3','==',1) And checkState('rj3','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('Z+','P4', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',12) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o3','==',1) And checkState('rj3','==',0) And asc3",
+    "actions": [
+     "sendMessage('Z+','P4', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',12) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o1','==',1) And checkState('rj1','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('X+','P2', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',12) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o1','==',1) And checkState('rj1','==',0) And asc1",
+    "actions": [
+     "sendMessage('X+','P2', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',12) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o2','==',1) And checkState('rj2','==',0) And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('X-','P1', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',12) And Not hasNeighbor('Y+') And checkState('ac','==',0) And checkState('sent','==',0) And checkState('o2','==',1) And checkState('rj2','==',0) And asc2",
+    "actions": [
+     "sendMessage('X-','P1', 1)",
+     "setState('sent',1)"
+    ]
+   },
+   {
+    "condition": "checkState('ra','==',1)",
+    "actions": [
+     "sendMessage('X+','A2', 1)",
+     "setState('ra',0)"
+    ]
+   },
+   {
+    "condition": "checkState('rr1','==',1)",
+    "actions": [
+     "sendMessage('X+','J2', 1)",
+     "setState('rr1',0)"
+    ]
+   },
+   {
+    "condition": "checkState('ra','==',2)",
+    "actions": [
+     "sendMessage('X-','A1', 1)",
+     "setState('ra',0)"
+    ]
+   },
+   {
+    "condition": "checkState('rr2','==',1)",
+    "actions": [
+     "sendMessage('X-','J1', 1)",
+     "setState('rr2',0)"
+    ]
+   },
+   {
+    "condition": "checkState('ra','==',3)",
+    "actions": [
+     "sendMessage('Z+','A4', 1)",
+     "setState('ra',0)"
+    ]
+   },
+   {
+    "condition": "checkState('rr3','==',1)",
+    "actions": [
+     "sendMessage('Z+','J4', 1)",
+     "setState('rr3',0)"
+    ]
+   },
+   {
+    "condition": "checkState('ra','==',4)",
+    "actions": [
+     "sendMessage('Z-','A3', 1)",
+     "setState('ra',0)"
+    ]
+   },
+   {
+    "condition": "checkState('rr4','==',1)",
+    "actions": [
+     "sendMessage('Z-','J3', 1)",
+     "setState('rr4',0)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',14) And hasNeighbor('Y+')",
+    "actions": [
+     "sendMessage('Y+','FS', state('fsd'))",
+     "sendMessage('Y+','SR', 0)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',14) And hasNeighbor('Y+') And checkState('d','>',0) And asc1 And checkState('h1','==',1) And checkState('o1','==',0)",
+    "actions": [
+     "sendMessage('Y+','SR', 1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',14) And hasNeighbor('Y+') And checkState('d','>',0) And asc2 And checkState('h2','==',1) And checkState('o2','==',0)",
+    "actions": [
+     "sendMessage('Y+','SR', 1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',14) And hasNeighbor('Y+') And checkState('d','>',0) And asc3 And checkState('h3','==',1) And checkState('o3','==',0)",
+    "actions": [
+     "sendMessage('Y+','SR', 1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',14) And hasNeighbor('Y+') And checkState('d','>',0) And asc4 And checkState('h4','==',1) And checkState('o4','==',0)",
+    "actions": [
+     "sendMessage('Y+','SR', 1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',14) And hasNeighbor('Y+') And checkState('d','==',0)",
+    "actions": [
+     "sendMessage('Y+','IN', 1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','<',116)",
+    "actions": [
+     "setState('kc', +1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',116)",
+    "actions": [
+     "setState('kc',0)"
+    ]
+   },
+   {
+    "condition": "checkState('g','<',32)",
+    "actions": [
+     "setState('g', +1)"
+    ]
+   }
+  ]
+ },
+ "Modulo": {
+  "onInit": [
+   {
+    "actions": [
+     "setState('g',0)",
+     "setState('kc',0)",
+     "setState('fsn',0)",
+     "setState('role',0)",
+     "setState('tid',0)",
+     "setState('bk',0)",
+     "setState('term',0)",
+     "setState('vin',0)",
+     "setState('vout',0)",
+     "setState('bkin',0)",
+     "setState('bkout',0)",
+     "setState('tfr',0)",
+     "setState('cp',0)",
+     "setState('cv',0)",
+     "setState('csv',0)",
+     "setState('rid',0)",
+     "setState('dead',0)",
+     "setState('src',0)",
+     "setState('mv',0)",
+     "setState('pv',0)",
+     "setState('pRoot',0)",
+     "setState('ins',0)",
+     "setState('par','NENHUM')",
+     "setState('tc','NENHUM')",
+     "setState('pd','NENHUM')",
+     "setState('cd','NENHUM')",
+     "setState('pin','NENHUM')",
+     "setState('tnp','NENHUM')",
+     "setState('tnc','NENHUM')",
+     "setState('fs','NENHUM')",
+     "setState('pO','NENHUM')",
+     "setState('pI','NENHUM')",
+     "setState('pF','NENHUM')",
+     "setColor('#4FC3F7')"
+    ]
+   }
+  ],
+  "onMessage": [
+   {
+    "condition": "checkMessage('FS')",
+    "actions": [
+     "setState('fsn', messageValue())"
+    ]
+   },
+   {
+    "condition": "checkMessage('SR') And checkState('src','==',0)",
+    "actions": [
+     "setState('src', messageValue())"
+    ]
+   },
+   {
+    "condition": "checkMessage('IN')",
+    "actions": [
+     "setState('ins',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('G') And calc And checkState('dead','!=',messageValue()) And checkState('rid','!=',messageValue()) And checkState('role','==',0) And checkState('tid','==',0)",
+    "actions": [
+     "setState('role',1)",
+     "setState('tid', messageValue())",
+     "setState('par', messageDirection())"
+    ]
+   },
+   {
+    "condition": "checkMessage('G') And calc And checkState('dead','!=',messageValue()) And checkState('rid','!=',messageValue()) And checkState('role','==',2) And checkState('tid','==',0) And checkState('vin','==',0) And checkState('pd','!=',messageDirection())",
+    "actions": [
+     "setState('vin',1)",
+     "setState('pin', messageDirection())",
+     "setState('tid', messageValue())"
+    ]
+   },
+   {
+    "condition": "checkMessage('H') And calc And checkState('dead','!=',messageValue()) And checkState('rid','!=',messageValue()) And checkState('role','==',2) And checkState('tid','==',0) And checkState('vout','==',0) And checkState('cd','==',messageDirection())",
+    "actions": [
+     "setState('vout',1)",
+     "setState('tid', messageValue())"
+    ]
+   },
+   {
+    "condition": "checkMessage('G') And calc And checkState('dead','!=',messageValue()) And checkState('rid','!=',messageValue()) And checkState('role','==',2) And checkState('tid','==',messageValue()) And checkState('vin','==',0) And checkState('pd','!=',messageDirection())",
+    "actions": [
+     "setState('vin',1)",
+     "setState('pin', messageDirection())",
+     "setState('tid', messageValue())"
+    ]
+   },
+   {
+    "condition": "checkMessage('H') And calc And checkState('dead','!=',messageValue()) And checkState('rid','!=',messageValue()) And checkState('role','==',2) And checkState('tid','==',messageValue()) And checkState('vout','==',0) And checkState('cd','==',messageDirection())",
+    "actions": [
+     "setState('vout',1)",
+     "setState('tid', messageValue())"
+    ]
+   },
+   {
+    "condition": "checkMessage('O') And calc And checkState('role','==',1) And checkState('tid','==',messageValue()) And checkState('bk','==',0) And checkState('par','==','NENHUM')",
+    "actions": [
+     "setState('bk',1)",
+     "setState('tc', messageDirection())",
+     "setState('pv', messageValue())",
+     "setState('pRoot',1)"
+    ]
+   },
+   {
+    "condition": "checkMessage('O') And calc And checkState('role','==',1) And checkState('tid','==',messageValue()) And checkState('bk','==',0) And checkState('par','!=','NENHUM')",
+    "actions": [
+     "setState('bk',1)",
+     "setState('tc', messageDirection())",
+     "setState('pv', messageValue())",
+     "setState('pO', state('par'))"
+    ]
+   },
+   {
+    "condition": "checkMessage('O') And calc And checkState('role','==',2) And checkState('tid','==',messageValue()) And checkState('vout','==',1) And checkState('bkout','==',0)",
+    "actions": [
+     "setState('bkout',1)",
+     "setState('tnc', messageDirection())",
+     "setState('pv', messageValue())",
+     "setState('pI', state('cd'))"
+    ]
+   },
+   {
+    "condition": "checkMessage('I') And calc And checkState('role','==',2) And checkState('tid','==',messageValue()) And checkState('vin','==',1) And checkState('bkin','==',0) And checkState('pd','==',messageDirection()) And checkState('pin','!=','SELF')",
+    "actions": [
+     "setState('bkin',1)",
+     "setState('tnp', state('pin'))",
+     "setState('pv', messageValue())",
+     "setState('pO', state('pin'))"
+    ]
+   },
+   {
+    "condition": "checkMessage('I') And calc And checkState('role','==',2) And checkState('tid','==',messageValue()) And checkState('vin','==',1) And checkState('bkin','==',0) And checkState('pd','==',messageDirection()) And checkState('pin','==','SELF')",
+    "actions": [
+     "setState('bkin',1)",
+     "setState('tfr',1)",
+     "setState('bkout',1)",
+     "setState('pv', messageValue())",
+     "setState('pI', state('cd'))"
+    ]
+   },
+   {
+    "condition": "checkMessage('F') And calc And checkState('role','==',1) And checkState('tid','==',messageValue()) And checkState('bk','==',1) And checkState('tc','==',state('fs'))",
+    "actions": [
+     "setState('role',2)",
+     "setState('pd', messageDirection())",
+     "setState('cd', state('tc'))",
+     "setState('term',1)",
+     "setState('rid', messageValue())",
+     "setState('cp',1)",
+     "setState('cv', messageValue())",
+     "setState('tid',0)",
+     "setState('bk',0)",
+     "setState('vin',0)",
+     "setState('vout',0)",
+     "setState('bkin',0)",
+     "setState('bkout',0)",
+     "setState('tfr',0)",
+     "setState('par','NENHUM')",
+     "setState('tc','NENHUM')",
+     "setState('pin','NENHUM')",
+     "setState('tnp','NENHUM')",
+     "setState('tnc','NENHUM')",
+     "setColor('#FFA726')"
+    ]
+   },
+   {
+    "condition": "checkMessage('F') And calc And checkState('role','==',1) And checkState('tid','==',messageValue()) And checkState('bk','==',1) And checkState('tc','!=',state('fs'))",
+    "actions": [
+     "setState('role',2)",
+     "setState('pd', messageDirection())",
+     "setState('cd', state('tc'))",
+     "setState('term',0)",
+     "setState('pF', state('tc'))",
+     "setState('pv', messageValue())",
+     "setState('rid', messageValue())",
+     "setState('tid',0)",
+     "setState('bk',0)",
+     "setState('vin',0)",
+     "setState('vout',0)",
+     "setState('bkin',0)",
+     "setState('bkout',0)",
+     "setState('tfr',0)",
+     "setState('par','NENHUM')",
+     "setState('tc','NENHUM')",
+     "setState('pin','NENHUM')",
+     "setState('tnp','NENHUM')",
+     "setState('tnc','NENHUM')",
+     "setColor('#FFA726')"
+    ]
+   },
+   {
+    "condition": "checkMessage('F') And calc And checkState('role','==',2) And checkState('tid','==',messageValue()) And checkState('cd','==',messageDirection()) And checkState('tfr','==',1)",
+    "actions": [
+     "setState('pF', state('pd'))",
+     "setState('pv', messageValue())",
+     "setState('rid', messageValue())",
+     "setState('role',0)",
+     "setState('pd','NENHUM')",
+     "setState('cd','NENHUM')",
+     "setState('term',0)",
+     "setState('tid',0)",
+     "setState('bk',0)",
+     "setState('vin',0)",
+     "setState('vout',0)",
+     "setState('bkin',0)",
+     "setState('bkout',0)",
+     "setState('tfr',0)",
+     "setState('par','NENHUM')",
+     "setState('tc','NENHUM')",
+     "setState('pin','NENHUM')",
+     "setState('tnp','NENHUM')",
+     "setState('tnc','NENHUM')",
+     "setColor('#4FC3F7')"
+    ]
+   },
+   {
+    "condition": "checkMessage('F') And calc And checkState('role','==',2) And checkState('tid','==',messageValue()) And checkState('cd','==',messageDirection()) And checkState('tfr','==',0) And checkState('bkout','==',1) And checkState('tnc','==',state('fs'))",
+    "actions": [
+     "setState('cd', state('tnc'))",
+     "setState('term',1)",
+     "setState('rid', messageValue())",
+     "setState('cp',1)",
+     "setState('cv', messageValue())",
+     "setState('tid',0)",
+     "setState('bk',0)",
+     "setState('vin',0)",
+     "setState('vout',0)",
+     "setState('bkin',0)",
+     "setState('bkout',0)",
+     "setState('tfr',0)",
+     "setState('par','NENHUM')",
+     "setState('tc','NENHUM')",
+     "setState('pin','NENHUM')",
+     "setState('tnp','NENHUM')",
+     "setState('tnc','NENHUM')"
+    ]
+   },
+   {
+    "condition": "checkMessage('F') And calc And checkState('role','==',2) And checkState('tid','==',messageValue()) And checkState('cd','==',messageDirection()) And checkState('tfr','==',0) And checkState('bkout','==',1) And checkState('tnc','!=',state('fs'))",
+    "actions": [
+     "setState('cd', state('tnc'))",
+     "setState('term',0)",
+     "setState('pF', state('tnc'))",
+     "setState('pv', messageValue())",
+     "setState('rid', messageValue())",
+     "setState('tid',0)",
+     "setState('bk',0)",
+     "setState('vin',0)",
+     "setState('vout',0)",
+     "setState('bkin',0)",
+     "setState('bkout',0)",
+     "setState('tfr',0)",
+     "setState('par','NENHUM')",
+     "setState('tc','NENHUM')",
+     "setState('pin','NENHUM')",
+     "setState('tnp','NENHUM')",
+     "setState('tnc','NENHUM')"
+    ]
+   },
+   {
+    "condition": "checkMessage('F') And calc And checkState('role','==',2) And checkState('tid','==',messageValue()) And checkState('bkin','==',1) And checkState('tnp','==',messageDirection())",
+    "actions": [
+     "setState('pF', state('pd'))",
+     "setState('pd', state('tnp'))",
+     "setState('pv', messageValue())",
+     "setState('rid', messageValue())",
+     "setState('tid',0)",
+     "setState('bk',0)",
+     "setState('vin',0)",
+     "setState('vout',0)",
+     "setState('bkin',0)",
+     "setState('bkout',0)",
+     "setState('tfr',0)",
+     "setState('par','NENHUM')",
+     "setState('tc','NENHUM')",
+     "setState('pin','NENHUM')",
+     "setState('tnp','NENHUM')",
+     "setState('tnc','NENHUM')"
+    ]
+   },
+   {
+    "condition": "checkMessage('CUT') And calc And checkState('role','==',1) And checkState('tid','==',messageValue())",
+    "actions": [
+     "setState('dead', messageValue())",
+     "setState('cp',1)",
+     "setState('cv', messageValue())",
+     "setState('role',0)",
+     "setState('tid',0)",
+     "setState('bk',0)",
+     "setState('vin',0)",
+     "setState('vout',0)",
+     "setState('bkin',0)",
+     "setState('bkout',0)",
+     "setState('tfr',0)",
+     "setState('par','NENHUM')",
+     "setState('tc','NENHUM')",
+     "setState('pin','NENHUM')",
+     "setState('tnp','NENHUM')",
+     "setState('tnc','NENHUM')"
+    ]
+   },
+   {
+    "condition": "checkMessage('CUT') And calc And checkState('role','==',2) And checkState('tid','==',messageValue()) And checkState('csv','!=',messageValue())",
+    "actions": [
+     "setState('dead', messageValue())",
+     "setState('csv', messageValue())",
+     "setState('cp',1)",
+     "setState('cv', messageValue())",
+     "setState('tid',0)",
+     "setState('bk',0)",
+     "setState('vin',0)",
+     "setState('vout',0)",
+     "setState('bkin',0)",
+     "setState('bkout',0)",
+     "setState('tfr',0)",
+     "setState('par','NENHUM')",
+     "setState('tc','NENHUM')",
+     "setState('pin','NENHUM')",
+     "setState('tnp','NENHUM')",
+     "setState('tnc','NENHUM')"
+    ]
+   },
+   {
+    "condition": "checkMessage('CUT') And calc And checkState('role','==',2) And checkState('tid','==',messageValue())",
+    "actions": [
+     "setState('dead', messageValue())",
+     "setState('tid',0)",
+     "setState('bk',0)",
+     "setState('vin',0)",
+     "setState('vout',0)",
+     "setState('bkin',0)",
+     "setState('bkout',0)",
+     "setState('tfr',0)",
+     "setState('par','NENHUM')",
+     "setState('tc','NENHUM')",
+     "setState('pin','NENHUM')",
+     "setState('tnp','NENHUM')",
+     "setState('tnc','NENHUM')"
+    ]
+   },
+   {
+    "condition": "checkMessage('CUT') And calc And checkState('rid','==',messageValue()) And checkState('csv','!=',messageValue())",
+    "actions": [
+     "setState('csv', messageValue())",
+     "setState('cp',1)",
+     "setState('cv', messageValue())"
+    ]
+   }
+  ],
+  "onStep": [
+   {
+    "condition": "ativo And checkState('kc','==',0)",
+    "actions": [
+     "setState('fsn',0)",
+     "setState('role',0)",
+     "setState('tid',0)",
+     "setState('bk',0)",
+     "setState('term',0)",
+     "setState('vin',0)",
+     "setState('vout',0)",
+     "setState('bkin',0)",
+     "setState('bkout',0)",
+     "setState('tfr',0)",
+     "setState('cp',0)",
+     "setState('cv',0)",
+     "setState('csv',0)",
+     "setState('rid',0)",
+     "setState('dead',0)",
+     "setState('src',0)",
+     "setState('mv',0)",
+     "setState('pv',0)",
+     "setState('pRoot',0)",
+     "setState('ins',0)",
+     "setState('par','NENHUM')",
+     "setState('tc','NENHUM')",
+     "setState('pd','NENHUM')",
+     "setState('cd','NENHUM')",
+     "setState('pin','NENHUM')",
+     "setState('tnp','NENHUM')",
+     "setState('tnc','NENHUM')",
+     "setState('fs','NENHUM')",
+     "setState('pO','NENHUM')",
+     "setState('pI','NENHUM')",
+     "setState('pF','NENHUM')",
+     "setColor('#4FC3F7')"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',15) And checkState('ins','==',1)",
+    "actions": [
+     "setColor('#66BB6A')"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',15) And checkState('fsn','==',1)",
+    "actions": [
+     "setState('fs','X+')"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',15) And checkState('fsn','==',2)",
+    "actions": [
+     "setState('fs','X-')"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',15) And checkState('fsn','==',3)",
+    "actions": [
+     "setState('fs','Z+')"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',15) And checkState('fsn','==',4)",
+    "actions": [
+     "setState('fs','Z-')"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',16) And checkState('src','==',1)",
+    "actions": [
+     "setState('role',1)",
+     "setState('tid', myId())",
+     "setState('par','NENHUM')",
+     "setColor('#E53935')"
+    ]
+   },
+   {
+    "condition": "calc And checkState('role','==',2) And checkState('vout','==',1) And checkState('vin','==',0)",
+    "actions": [
+     "setState('vin',1)",
+     "setState('pin','SELF')"
+    ]
+   },
+   {
+    "condition": "calc And checkState('role','==',1) And checkState('tid','!=',0) And checkState('bk','==',0) And checkState('fs','!=','NENHUM') And checkState('par','==','NENHUM')",
+    "actions": [
+     "setState('bk',1)",
+     "setState('tc', state('fs'))",
+     "setState('pv', state('tid'))",
+     "setState('pRoot',1)"
+    ]
+   },
+   {
+    "condition": "calc And checkState('role','==',1) And checkState('tid','!=',0) And checkState('bk','==',0) And checkState('fs','!=','NENHUM') And checkState('par','!=','NENHUM')",
+    "actions": [
+     "setState('bk',1)",
+     "setState('tc', state('fs'))",
+     "setState('pv', state('tid'))",
+     "setState('pO', state('par'))"
+    ]
+   },
+   {
+    "condition": "calc And checkState('role','==',2) And checkState('vout','==',1) And checkState('bkout','==',0) And checkState('fs','!=','NENHUM') And checkState('term','==',0)",
+    "actions": [
+     "setState('bkout',1)",
+     "setState('tnc', state('fs'))",
+     "setState('pv', state('tid'))",
+     "setState('pI', state('cd'))"
+    ]
+   },
+   {
+    "condition": "calc And checkState('role','==',2) And checkState('vout','==',1) And checkState('bkout','==',0) And checkState('fs','!=','NENHUM') And checkState('term','==',1) And checkState('cd','!=',state('fs'))",
+    "actions": [
+     "setState('bkout',1)",
+     "setState('tnc', state('fs'))",
+     "setState('pv', state('tid'))",
+     "setState('pI', state('cd'))"
+    ]
+   },
+   {
+    "condition": "calc And checkState('role','==',1) And checkState('tid','!=',0) And checkState('bk','==',0)",
+    "actions": [
+     "sendMessage('X+','G', state('tid'))",
+     "sendMessage('X-','G', state('tid'))",
+     "sendMessage('Z+','G', state('tid'))",
+     "sendMessage('Z-','G', state('tid'))"
+    ]
+   },
+   {
+    "condition": "calc And checkState('role','==',2) And checkState('vout','==',1) And checkState('bkout','==',0)",
+    "actions": [
+     "sendMessage('X+','G', state('tid'))",
+     "sendMessage('X-','G', state('tid'))",
+     "sendMessage('Z+','G', state('tid'))",
+     "sendMessage('Z-','G', state('tid'))"
+    ]
+   },
+   {
+    "condition": "calc And checkState('role','==',2) And checkState('vin','==',1) And checkState('bkin','==',0) And checkState('pd','!=','NENHUM')",
+    "actions": [
+     "sendMessage(state('pd'),'H', state('tid'))"
+    ]
+   },
+   {
+    "condition": "calc And checkState('pRoot','==',1) And checkState('tc','==',state('fs'))",
+    "actions": [
+     "setState('pRoot',0)",
+     "setState('role',2)",
+     "setState('pd','NENHUM')",
+     "setState('cd', state('tc'))",
+     "setState('term',1)",
+     "setState('rid', state('pv'))",
+     "setState('cp',1)",
+     "setState('cv', state('pv'))",
+     "setState('tid',0)",
+     "setState('bk',0)",
+     "setState('vin',0)",
+     "setState('vout',0)",
+     "setState('bkin',0)",
+     "setState('bkout',0)",
+     "setState('tfr',0)",
+     "setState('par','NENHUM')",
+     "setState('tc','NENHUM')",
+     "setState('pin','NENHUM')",
+     "setState('tnp','NENHUM')",
+     "setState('tnc','NENHUM')",
+     "setColor('#FFA726')"
+    ]
+   },
+   {
+    "condition": "calc And checkState('pRoot','==',1) And checkState('tc','!=',state('fs'))",
+    "actions": [
+     "setState('pRoot',0)",
+     "setState('role',2)",
+     "setState('pd','NENHUM')",
+     "setState('cd', state('tc'))",
+     "setState('term',0)",
+     "setState('pF', state('tc'))",
+     "setState('rid', state('pv'))",
+     "setState('tid',0)",
+     "setState('bk',0)",
+     "setState('vin',0)",
+     "setState('vout',0)",
+     "setState('bkin',0)",
+     "setState('bkout',0)",
+     "setState('tfr',0)",
+     "setState('par','NENHUM')",
+     "setState('tc','NENHUM')",
+     "setState('pin','NENHUM')",
+     "setState('tnp','NENHUM')",
+     "setState('tnc','NENHUM')",
+     "setColor('#FFA726')"
+    ]
+   },
+   {
+    "condition": "calc And checkState('pO','!=','NENHUM')",
+    "actions": [
+     "sendMessage(state('pO'),'O', state('pv'))",
+     "setState('pO','NENHUM')"
+    ]
+   },
+   {
+    "condition": "calc And checkState('pI','!=','NENHUM')",
+    "actions": [
+     "sendMessage(state('pI'),'I', state('pv'))",
+     "setState('pI','NENHUM')"
+    ]
+   },
+   {
+    "condition": "calc And checkState('pF','!=','NENHUM')",
+    "actions": [
+     "sendMessage(state('pF'),'F', state('pv'))",
+     "setState('pF','NENHUM')"
+    ]
+   },
+   {
+    "condition": "calc And checkState('cp','==',1)",
+    "actions": [
+     "sendMessage('X+','CUT', state('cv'))",
+     "sendMessage('X-','CUT', state('cv'))",
+     "sendMessage('Z+','CUT', state('cv'))",
+     "sendMessage('Z-','CUT', state('cv'))",
+     "setState('cp',0)"
+    ]
+   },
+   {
+    "condition": "transp And checkState('role','==',2) And checkState('mv','==',0) And checkState('cd','==','X+') And canMove('X+')",
+    "actions": [
+     "move('X+')",
+     "setState('mv',1)"
+    ]
+   },
+   {
+    "condition": "transp And checkState('role','==',2) And checkState('mv','==',0) And checkState('cd','==','X-') And canMove('X-')",
+    "actions": [
+     "move('X-')",
+     "setState('mv',1)"
+    ]
+   },
+   {
+    "condition": "transp And checkState('role','==',2) And checkState('mv','==',0) And checkState('cd','==','Z+') And canMove('Z+')",
+    "actions": [
+     "move('Z+')",
+     "setState('mv',1)"
+    ]
+   },
+   {
+    "condition": "transp And checkState('role','==',2) And checkState('mv','==',0) And checkState('cd','==','Z-') And canMove('Z-')",
+    "actions": [
+     "move('Z-')",
+     "setState('mv',1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','<',116)",
+    "actions": [
+     "setState('kc', +1)"
+    ]
+   },
+   {
+    "condition": "ativo And checkState('kc','==',116)",
+    "actions": [
+     "setState('kc',0)"
+    ]
+   },
+   {
+    "condition": "checkState('g','<',32)",
+    "actions": [
+     "setState('g', +1)"
+    ]
+   }
+  ]
+ },
+ "definitions": {
+  "ativo": "checkState('g','==',32)",
+  "calc": "ativo And checkState('kc','>=',16) And checkState('kc','<',86)",
+  "transp": "ativo And checkState('kc','>=',86)",
+  "asc1": "checkState('ex','>',0) And checkState('ex','>=',state('ez')) And checkState('ex','>=',state('ezn'))",
+  "asc2": "checkState('exn','>',0) And checkState('exn','>=',state('ez')) And checkState('exn','>=',state('ezn'))",
+  "asc3": "checkState('ez','>',0) And checkState('ez','>=',state('ex')) And checkState('ez','>=',state('exn'))",
+  "asc4": "checkState('ezn','>',0) And checkState('ezn','>=',state('ex')) And checkState('ezn','>=',state('exn'))"
+ }
+}

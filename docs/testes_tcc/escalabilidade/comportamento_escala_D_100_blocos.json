@@ -1,0 +1,613 @@
+{
+  "Particula_Regras": {
+    "onInit": [
+      {
+        "actions": [
+          "setState('x', 0)"
+        ]
+      }
+    ],
+    "onStep": [
+      {
+        "condition": "checkState('x', '==', 1)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 2)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 3)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 4)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 5)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 6)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 7)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 8)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 9)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 10)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 11)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 12)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 13)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 14)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 15)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 16)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 17)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 18)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 19)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 20)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 21)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 22)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 23)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 24)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 25)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 26)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 27)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 28)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 29)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 30)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 31)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 32)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 33)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 34)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 35)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 36)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 37)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 38)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 39)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 40)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 41)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 42)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 43)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 44)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 45)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 46)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 47)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 48)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 49)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 50)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 51)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 52)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 53)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 54)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 55)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 56)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 57)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 58)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 59)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 60)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 61)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 62)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 63)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 64)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 65)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 66)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 67)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 68)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 69)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 70)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 71)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 72)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 73)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 74)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 75)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 76)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 77)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 78)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 79)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 80)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 81)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 82)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 83)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 84)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 85)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 86)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 87)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 88)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 89)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 90)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 91)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 92)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 93)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 94)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 95)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 96)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 97)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 98)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 99)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 100)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      }
+    ]
+  }
+}

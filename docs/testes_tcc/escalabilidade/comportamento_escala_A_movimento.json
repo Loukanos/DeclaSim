@@ -1,0 +1,20 @@
+{
+  "Particula_Simples": {
+    "onInit": [
+      {
+        "actions": [
+          "setState('steps', 0)"
+        ]
+      }
+    ],
+    "onStep": [
+      {
+        "condition": "checkState('steps', '<', 30) And Not hasNeighbor('X+')",
+        "actions": [
+          "move('X+')",
+          "setState('steps', +1)"
+        ]
+      }
+    ]
+  }
+}

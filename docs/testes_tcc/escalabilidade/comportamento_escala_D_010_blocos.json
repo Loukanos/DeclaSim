@@ -1,0 +1,73 @@
+{
+  "Particula_Regras": {
+    "onInit": [
+      {
+        "actions": [
+          "setState('x', 0)"
+        ]
+      }
+    ],
+    "onStep": [
+      {
+        "condition": "checkState('x', '==', 1)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 2)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 3)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 4)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 5)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 6)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 7)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 8)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 9)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      },
+      {
+        "condition": "checkState('x', '==', 10)",
+        "actions": [
+          "setColor('#FF0000')"
+        ]
+      }
+    ]
+  }
+}

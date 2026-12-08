@@ -1,0 +1,26 @@
+{
+  "Particula_Emissora": {
+    "onInit": [
+      {
+        "actions": [
+          "setState('recebidas', 0)"
+        ]
+      }
+    ],
+    "onStep": [
+      {
+        "actions": [
+          "sendMessage('PING')"
+        ]
+      }
+    ],
+    "onMessage": [
+      {
+        "condition": "checkMessage('PING')",
+        "actions": [
+          "setState('recebidas', +1)"
+        ]
+      }
+    ]
+  }
+}
